@@ -47,11 +47,6 @@ SimpleClockApplication/
 └── README.md
 ```
 
-## Project Screenshots
-
-### Project Structure
-
-![Project structure](https://github.com/user-attachments/assets/e4014266-1312-46f8-8c14-a7e8b7e8efc8)
 
 ### Application Output
 
